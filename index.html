@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .canvas{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        
+        }
+
+        header,
+        footer {
+            background-image: linear-gradient(rgb(31, 101, 31) ,rgb(67, 67, 67),rgb(255, 255, 112));
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .buttons {
+            display: flex;
+            background-color: rgb(154, 152, 152);
+      
+        }
+
+        button {
+            padding: 10px 10px;
+            flex-grow: 1;
+            margin: 5px;
+        }
+        .cards{
+            display: flex;
+            padding: 20px;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .card{
+            width: 500px;
+            box-shadow: 5px 5px 20px black;
+            margin: 10px;
+
+        }
+        .card img{
+            width: 100%;
+            height: 300px;
+        }
+        .card button{
+            width: 95%;
+
+        }
+        .card p{
+            padding: 10px;
+        }
+        .main{
+            height: 100vh;
+          
+        }
+       footer{
+        position: fixed;
+        bottom: 0;
+        width: 100vw;
+       }
+       @media screen and (max-width:600px){
+        .buttons{
+            flex-direction: column;
+        }
+       }
+    </style>
+</head>
+
+<body>
+    
+    <div class="canvas"><header>
+        <h1>POWER GRID:Store or Homepage</h1>
+    </header>
+    <section class="buttons">
+        <button>Home</button>
+        <button>About</button>
+        <button>Services</button>
+        <button>Career</button>
+        <button>Contact us</button>
+    </section>
+    <section class="main">
+        <div class="cards">
+            <div class="card">
+                <img src="computer-1836330_1280.png" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cumque, corrupti fugit molestias, repellendus aut ea ratione, excepturi omnis esse quod laborum dignissimos perspiciatis velit officia vitae pariatur? Placeat, voluptatem eligendi!</p>
+                <button> go some where</button>
+            </div>
+           <div class="card">
+                <img src="binary-code-475664_1280.jpg" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cumque, corrupti fugit molestias, repellendus aut ea ratione, excepturi omnis esse quod laborum dignissimos perspiciatis velit officia vitae pariatur? Placeat, voluptatem eligendi!</p>
+                <button> go some where</button>
+            </div> <div class="card">
+                <img src="technology-1283624_1280.jpg" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cumque, corrupti fugit molestias, repellendus aut ea ratione, excepturi omnis esse quod laborum dignissimos perspiciatis velit officia vitae pariatur? Placeat, voluptatem eligendi!</p>
+                <button> go some where</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+            <h1>POWER GRID:Store or Homepage</h1>
+    </footer>
+    </div>
+</body>
+
+</html>
